@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Slider</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="slide">
+            <div class="item" style="background-image: url(download.jfif);">
+                <div class="content">
+                    <div class="name">PARCUME</div>
+                    <div class="about">"More than a scent — it's a signature. ✨"</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(coco.jfif);">
+                <div class="content">
+                    <div class="name">COCO (CHANEL)</div>
+                    <div class="about">"✨Crafted for those who dare to stand out. A powerful scent that defines confidence, passion, and individuality."</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(perfume\ 2.jpg);">
+                <div class="content">
+                    <div class="name">OUD & ROSES</div>
+                    <div class="about">"👑Delicate yet unforgettable, this perfume wraps you in a gentle aura of beauty, confidence, and irresistible charm."</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(gucci.jfif);">
+                <div class="content">
+                    <div class="name">GUCCI</div>
+                    <div class="about">🌸 A perfect blend of elegance and sophistication</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(stawberry.jfif);">
+                <div class="content">
+                    <div class="name">STAWBERRY</div>
+                    <div class="about">🌿 Long-lasting fragrance that leaves a signature trail</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+            
+            <div class="item" style="background-image: url(last.jfif);">
+                <div class="content">
+                    <div class="name">ARMAF</div>
+                    <div class="about">💎 Crafted for confident, bold personalities</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+        </div>
+        <div class="btns">
+            <button class="prev"><i class="fas fa-arrow-left"></i></button>
+            <button class="next"><i class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>   
+
+    <script>
+        let next = document.querySelector('.next');
+        let prev = document.querySelector('.prev');
+        let slide = document.querySelector('.slide');
+
+        next.addEventListener('click', () => {
+            let items = document.querySelectorAll('.item');
+            slide.appendChild(items[0]);
+        });
+
+        prev.addEventListener('click', () => {
+            const items = document.querySelectorAll('.item');
+            slide.prepend(items[items.length - 1]);
+        });
+    </script>
+</body>
+</html>
